@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --bio-dark: #050B18;
+  --bio-navy: #0D1B2A;
+  --bio-cyan: #00D4FF;
+  --bio-purple: #7C3AED;
+  --bio-green: #00FF88;
+}
+
+@theme inline {
+  --color-bio-dark: var(--bio-dark);
+  --color-bio-navy: var(--bio-navy);
+  --color-bio-cyan: var(--bio-cyan);
+  --color-bio-purple: var(--bio-purple);
+  --color-bio-green: var(--bio-green);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--bio-dark);
+  color: #E2E8F0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bio-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bio-cyan);
+  border-radius: 3px;
+}
+
+@keyframes wave-move {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 20px rgba(0, 212, 255, 0.3); }
+  100% { box-shadow: 0 0 40px rgba(0, 212, 255, 0.8); }
+}
+
+.glass-card {
+  background: rgba(13, 27, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

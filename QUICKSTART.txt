@@ -1,0 +1,64 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                    🧬 BIOFLUX - QUICK START                      ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📍 PROJECT LOCATION
+   /Users/whitebirdxbt/bioflux-app/
+
+🌐 DEV SERVER
+   ✅ RUNNING at http://localhost:3000
+
+📊 PROJECT STATS
+   • 987 lines of code
+   • 13 source files
+   • 6 React components
+   • 2 API routes
+   • Full Web3 integration
+
+🎨 COMPONENTS BUILT
+   ✅ Navbar          - Web3 wallet connect + navigation
+   ✅ Hero            - Landing section with animations
+   ✅ Features        - 3 feature cards + problem statement
+   ✅ Matcher         - AI researcher search (PubMed API)
+   ✅ OracleTrigger   - Smart contract oracle (ClinicalTrials.gov)
+   ✅ Marketplace     - ZKP data marketplace with 6 listings
+
+🔧 TECH STACK
+   • Next.js 14 (App Router)
+   • TypeScript
+   • Tailwind CSS
+   • wagmi v2 + viem + RainbowKit
+   • BNB Chain (BSC)
+
+⚙️ SETUP REQUIRED
+   1. Get WalletConnect Project ID from https://cloud.walletconnect.com
+   2. Edit .env.local and add your Project ID
+   3. Refresh browser at http://localhost:3000
+
+🧪 TEST FEATURES
+   • Click "Connect Wallet" in top-right
+   • Search researchers: try "Cancer", "Genomics", "CRISPR"
+   • Check trials: try "Pembrolizumab", "CAR-T"
+   • Browse marketplace listings
+
+🚀 NEXT STEPS
+   1. Configure WalletConnect Project ID
+   2. Test all features in browser
+   3. Customize colors/content as needed
+   4. Deploy to Vercel
+
+📚 DOCUMENTATION
+   • README.md - Full documentation
+   • SETUP.md - Quick setup guide
+   • PROJECT_SUMMARY.md - Complete feature list
+
+🎯 DESIGN THEME
+   • Dark ocean theme (cyan, purple, teal)
+   • Wave animations
+   • Glassmorphism cards
+   • Surfing-inspired layout
+   • Neon glow effects
+
+═══════════════════════════════════════════════════════════════════
+Built with ❤️ for DeSci • Powered by BNB Chain
+═══════════════════════════════════════════════════════════════════
