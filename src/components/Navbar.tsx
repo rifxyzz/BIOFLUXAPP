@@ -17,6 +17,7 @@ export default function Navbar() {
           <Link href="#marketplace" className="hover:text-[#00D4FF] transition">Marketplace</Link>
         </div>
 
+        {/* Web3 Wallet Connection */}
         <ConnectButton />
       </div>
     </nav>
